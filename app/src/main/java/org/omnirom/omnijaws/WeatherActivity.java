@@ -23,7 +23,7 @@ import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
 
-import com.android.internal.util.yaap.OmniJawsClient;
+import com.android.internal.util.haloui.OmniJawsClient;
 
 import java.util.Calendar;
 
